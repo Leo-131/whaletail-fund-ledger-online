@@ -1,2 +1,19 @@
-# whaletail-fund-ledger-online
-Encrypted single-file fund ledger web app; AES-256-GCM; no plaintext financial data
+# 鲸尾经管 · 加密在线版
+
+在线入口：https://leo-131.github.io/whaletail-fund-ledger-online/
+
+本仓库只包含一个使用 AES-256-GCM 加密的单文件网页应用及本说明，不含明文财务流水、客户名单或原始表格。
+
+## 使用方式
+
+1. 打开在线入口；
+2. 输入系统管理员通过安全渠道提供的访问口令；
+3. 浏览器在本机内存中解密后加载分析系统，支持 8 个工作区、全板块折叠、侧栏收起、台账检索与 CSV 导出。
+
+口令不会上传到 GitHub 或任何服务器，也不会写入网址、Cookie 或 localStorage；刷新页面或更换设备后需要重新输入。
+
+## 发布说明
+
+- 版本：v1.0.0
+  - 加密：PBKDF2-SHA256（310,000 次迭代）+ AES-256-GCM
+  - 仓库仅保存密文成品；源代码、明文快照与访问口令回执均保留在授权管理员的本地设备。
